@@ -1,0 +1,11 @@
+Report ID: FSR-005
+Equipment: Cooling Skid CS-2
+Technician: L. Tanaka
+Date: 2026-05-28
+Site: Plant B
+
+Coolant flow dropped. Found the hydraulic pump cavitating and the temperature
+sensor reading high. Replaced the temp sensor and bled the hydraulic pump.
+Inspected the VFD driving the circulation motor; reduced the acceleration ramp
+to limit overcurrent. The control board cooling fan had failed and was
+replaced. Pressure sensor trends are now stable.

@@ -1,0 +1,11 @@
+Report ID: FSR-004
+Equipment: Packaging Robot PR-3
+Technician: S. Müller
+Date: 2026-05-22
+Site: Plant C
+
+The HMI panel froze intermittently. Updated firmware on the operator panel
+and reseated the control board connectors. A pressure sensor on the gripper
+read out of range; calibrated the press sensor. The solenoid valve cluster
+controlling the vacuum cups was leaking; replaced two sol valve units.
+Robot cycle time returned to nominal. No PLC alarms after the fix.

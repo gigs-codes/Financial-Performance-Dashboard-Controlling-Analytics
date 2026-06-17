@@ -1,0 +1,12 @@
+Report ID: FSR-001
+Equipment: Hydraulic Press HP-400
+Technician: M. Klein
+Date: 2026-05-12
+Site: Plant A
+
+Found the hydraulic pump leaking at the inlet manifold. Pressure sensor
+reading was erratic, fluctuating between 120 and 180 bar. Replaced the
+o-ring on the hyd pump and recalibrated the pressure sensor. The solenoid
+valve on circuit B was sticking and was cleaned. After reassembly the
+hydraulic pump held steady pressure. Recommend monitoring the press sensor
+over the next maintenance interval.

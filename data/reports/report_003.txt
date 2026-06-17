@@ -1,0 +1,11 @@
+Report ID: FSR-003
+Equipment: Compressor Unit CU-7
+Technician: J. Okoro
+Date: 2026-05-19
+Site: Plant A
+
+Compressor unit was overheating due to a clogged intercooler. Cleaned the
+intercooler and checked the pressure sensor on the discharge line. The hydr
+pump feeding the unloader was noisy; replaced the o-ring and topped up the
+hydraulic fluid. Solenoid valve actuation was slow, indicating low control
+voltage from the control board. PLC fault log cleared.

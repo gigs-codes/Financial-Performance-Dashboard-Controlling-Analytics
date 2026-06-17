@@ -1,0 +1,11 @@
+Report ID: FSR-002
+Equipment: Conveyor Line CL-12
+Technician: A. Rossi
+Date: 2026-05-14
+Site: Plant B
+
+The VFD tripped on overcurrent during startup. Inspected the control board
+and found a burnt capacitor. Replaced the control pcb and reset the PLC.
+The temperature sensor near the motor bearing showed an open circuit, so
+the temp sensor was swapped. Conveyor resumed normal operation. The operator
+panel displayed no further faults.
